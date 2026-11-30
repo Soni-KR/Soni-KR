@@ -1,23 +1,19 @@
-<img src="header.webp" alt="Solo Leveling scene — Mourad Kraiem, applied ML" width="100%">
+<img src="scene.webp" alt="Mourad · Solo Leveling. Computer vision and language models equipped." width="100%">
 
-<p align="center"><a href="https://mouradkraiem.vercel.app"><img src="contact-0.png" alt="Portfolio" width="142"></a> <a href="https://www.linkedin.com/in/mourad-kraiem-99a0952a1/"><img src="contact-1.png" alt="LinkedIn" width="142"></a> <a href="https://github.com/Soni-KR/Improving-News-Prediction-through-Multi-Agent-Systems"><img src="contact-2.png" alt="Research" width="142"></a> <a href="mailto:mourad.kraiem@ensi-uma.tn"><img src="contact-3.png" alt="Let’s Talk" width="142"></a></p>
+<p align="center"><img src="inventory.png" alt="Python, PyTorch, NumPy and scikit-learn runes for modelling; FastAPI, Django, React and PostgreSQL for deployment." width="740"></p>
 
-<p align="center"><a href="https://github.com/Soni-KR"><img src="https://komarev.com/ghpvc/?username=Soni-KR&amp;style=flat-square&amp;color=8271db&amp;label=PROFILE+VIEWS" alt="Profile views"></a> <a href="https://github.com/Soni-KR?tab=followers"><img src="https://img.shields.io/github/followers/Soni-KR?style=flat-square&amp;label=FOLLOWERS&amp;color=8271db&amp;labelColor=10172b" alt="GitHub followers"></a></p>
+<p align="center"><img src="project-sign.png" alt="Selected projects" width="385"></p>
 
-<p>I build models that pull useful signals out of images and text. My dungeon drops below are tools from those experiments.</p>
+<p align="center"><a href="https://github.com/Soni-KR/pcdent"><img src="item-0.webp" alt="PCDent — Dentist-reviewed detections on panoramic scans." width="365"></a> <img src="item-1.webp" alt="MG-Retriever — Graph retrieval for Arabic medical questions." width="365"></p>
 
-<img src="inventory.webp" alt="Equipped runes: Python, PyTorch, NumPy, pandas, scikit-learn, FastAPI, Django, React, PostgreSQL, Jupyter" width="100%">
+<p align="center"><a href="https://github.com/Soni-KR/AIGOAT1.0-Task2-Monocular-Depth-Estimation-from-Single-RGB-Images-solution"><img src="item-2.webp" alt="AI GOAT — A dense depth map from one RGB image." width="365"></a> <a href="https://github.com/Soni-KR/penalty-kick-ml-learning-path"><img src="item-3.webp" alt="Penalty Kick ML — Sixteen notebooks on predicting a penalty." width="365"></a></p>
 
-<img src="projects.webp" alt="Dungeon rewards" width="100%">
+<p align="center"><strong>SYP 7.0</strong> · 1st &nbsp; / &nbsp; <strong>DataLeaders 1.0</strong> · 1st &nbsp; / &nbsp; <strong>AI GOAT 1.0</strong> · 2nd</p>
 
-<p align="center"><a href="https://github.com/Soni-KR/pcdent"><img src="item-1.webp" alt="PCDent — Dental scan viewer. YOLOv8 · Django" width="285"></a> <a href="https://github.com/Soni-KR/AIGOAT1.0-Task2-Monocular-Depth-Estimation-from-Single-RGB-Images-solution"><img src="item-2.webp" alt="AI GOAT — Depth camera. ONNX · FastAPI" width="285"></a> <img src="item-3.webp" alt="MG-Retriever — Evidence codex. Graph-RAG · NLP" width="285"></p>
+<p align="center"><a href="https://mouradkraiem.vercel.app"><img src="nav-0.png" alt="Portfolio" width="115"></a> <a href="https://www.linkedin.com/in/mourad-kraiem-99a0952a1/"><img src="nav-1.png" alt="LinkedIn" width="115"></a> <a href="https://github.com/Soni-KR/Improving-News-Prediction-through-Multi-Agent-Systems"><img src="nav-2.png" alt="Research" width="115"></a> <a href="mailto:mourad.kraiem@ensi-uma.tn"><img src="nav-3.png" alt="Email" width="115"></a></p>
 
-<p><strong>PCDent</strong> · A dentist reviews detections on a panoramic X-ray before approving the report.</p>
+<p align="center"><a href="https://github.com/Soni-KR"><img src="https://komarev.com/ghpvc/?username=Soni-KR&amp;style=flat-square&amp;color=535353&amp;label=PROFILE+VIEWS" alt="Profile views"></a> &nbsp; <a href="https://github.com/Soni-KR?tab=followers"><img src="https://img.shields.io/github/followers/Soni-KR?style=flat-square&amp;label=FOLLOWERS&amp;color=535353&amp;labelColor=555555" alt="GitHub followers"></a></p>
 
-<p><strong>AI GOAT</strong> · A single RGB image goes in. An ONNX model returns a dense depth map.</p>
+<hr>
 
-<p><strong>MG-Retriever</strong> · A Graph-RAG research system traces Arabic medical answers back to their sources.</p>
-
-<img src="honours.webp" alt="Raid clearances" width="100%">
-
-<p><strong>1st · SYP 7.0</strong> — stART, an AI and VR project for artist communities.<br><strong>1st · DataLeaders 1.0</strong> — voting-behaviour modelling with CatBoost.<br><strong>2nd · AI GOAT 1.0</strong> — hyperspectral reconstruction and monocular depth estimation.</p>
+<p align="center"><a href="../solo-leveling/README.md">Solo Leveling</a> &nbsp;·&nbsp; <a href="../assassins-creed/README.md">Assassin’s Creed</a> &nbsp;·&nbsp; <a href="../one-piece/README.md">One Piece</a> &nbsp;·&nbsp; <a href="../gta/README.md">GTA</a> &nbsp;·&nbsp; <a href="../football/README.md">Football</a> &nbsp;·&nbsp; <a href="../../README.md">All worlds</a></p>

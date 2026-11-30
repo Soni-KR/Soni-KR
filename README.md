@@ -1,16 +1,17 @@
-# Mourad Kraiem
+<img src="assets/worlds.gif" alt="Mourad at ENSI. Five illustrated worlds introduce his work in computer vision and language models. Each world shows its own tech inventory." width="100%">
 
-![Mourad’s mascot, tech inventory and project collectibles across five worlds](assets/five-worlds.gif)
+<p align="center"><img src="assets/sign.gif" alt="Selected projects" width="385"></p>
 
-<p align="center"><a href="https://mouradkraiem.vercel.app"><img src="assets/contact-0.png" alt="Portfolio" width="142"></a> <a href="https://www.linkedin.com/in/mourad-kraiem-99a0952a1/"><img src="assets/contact-1.png" alt="LinkedIn" width="142"></a> <a href="https://github.com/Soni-KR/Improving-News-Prediction-through-Multi-Agent-Systems"><img src="assets/contact-2.png" alt="Research" width="142"></a> <a href="mailto:mourad.kraiem@ensi-uma.tn"><img src="assets/contact-3.png" alt="Let’s Talk" width="142"></a></p>
+<p align="center"><a href="https://github.com/Soni-KR/pcdent"><img src="assets/project-0.gif" alt="PCDent — Dentist-reviewed detections on panoramic scans." width="365"></a> <img src="assets/project-1.gif" alt="MG-Retriever — Graph retrieval for Arabic medical questions." width="365"></p>
 
-<p align="center"><a href="https://github.com/Soni-KR"><img src="https://komarev.com/ghpvc/?username=Soni-KR&amp;style=flat-square&amp;color=73aff5&amp;label=PROFILE+VIEWS" alt="Profile views"></a> <a href="https://github.com/Soni-KR?tab=followers"><img src="https://img.shields.io/github/followers/Soni-KR?style=flat-square&amp;label=FOLLOWERS&amp;color=73aff5&amp;labelColor=18212f" alt="GitHub followers"></a></p>
+<p align="center"><a href="https://github.com/Soni-KR/AIGOAT1.0-Task2-Monocular-Depth-Estimation-from-Single-RGB-Images-solution"><img src="assets/project-2.gif" alt="AI GOAT — A dense depth map from one RGB image." width="365"></a> <a href="https://github.com/Soni-KR/penalty-kick-ml-learning-path"><img src="assets/project-3.gif" alt="Penalty Kick ML — Sixteen notebooks on predicting a penalty." width="365"></a></p>
 
-Explore an edition at your own pace: [Solo Leveling](editions/solo-leveling/README.md) · [Assassin’s Creed](editions/assassins-creed/README.md) · [One Piece](editions/one-piece/README.md) · [GTA](editions/gta/README.md) · [Football](editions/football/README.md)
+<p align="center"><strong>SYP 7.0</strong> · 1st &nbsp; / &nbsp; <strong>DataLeaders 1.0</strong> · 1st &nbsp; / &nbsp; <strong>AI GOAT 1.0</strong> · 2nd</p>
 
-## Selected work
+<p align="center"><a href="https://mouradkraiem.vercel.app"><img src="assets/nav-0.gif" alt="Portfolio" width="115"></a> <a href="https://www.linkedin.com/in/mourad-kraiem-99a0952a1/"><img src="assets/nav-1.gif" alt="LinkedIn" width="115"></a> <a href="https://github.com/Soni-KR/Improving-News-Prediction-through-Multi-Agent-Systems"><img src="assets/nav-2.gif" alt="Research" width="115"></a> <a href="mailto:mourad.kraiem@ensi-uma.tn"><img src="assets/nav-3.gif" alt="Email" width="115"></a></p>
 
-- [PCDent](https://github.com/Soni-KR/pcdent) — dentist-reviewed panoramic X-ray analysis.
-- MG-Retriever — evidence retrieval for Arabic medical questions.
-- [AI GOAT](https://github.com/Soni-KR/AIGOAT1.0-Task2-Monocular-Depth-Estimation-from-Single-RGB-Images-solution) — depth estimation from a single image.
-- [Penalty Kick ML](https://github.com/Soni-KR/penalty-kick-ml-learning-path) — sixteen notebooks on predicting penalty kicks.
+<p align="center"><a href="https://github.com/Soni-KR"><img src="https://komarev.com/ghpvc/?username=Soni-KR&amp;style=flat-square&amp;color=535353&amp;label=PROFILE+VIEWS" alt="Profile views"></a> &nbsp; <a href="https://github.com/Soni-KR?tab=followers"><img src="https://img.shields.io/github/followers/Soni-KR?style=flat-square&amp;label=FOLLOWERS&amp;color=535353&amp;labelColor=555555" alt="GitHub followers"></a></p>
+
+<hr>
+
+<p align="center"><a href="editions/solo-leveling/README.md">Solo Leveling</a> &nbsp;·&nbsp; <a href="editions/assassins-creed/README.md">Assassin’s Creed</a> &nbsp;·&nbsp; <a href="editions/one-piece/README.md">One Piece</a> &nbsp;·&nbsp; <a href="editions/gta/README.md">GTA</a> &nbsp;·&nbsp; <a href="editions/football/README.md">Football</a></p>
