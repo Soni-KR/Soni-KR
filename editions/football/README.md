@@ -1,19 +1,31 @@
-<img src="scene.webp" alt="Mourad · Football. One penalty kick. Sixteen ML notebooks." width="100%">
+<img src="../../assets/collection/football/hero.svg" width="100%" alt="Mourad Kraiem · Football · Animated tech inventory">
 
-<p align="center"><img src="inventory.png" alt="A 4–3–3 formation for the ML pipeline: storage in goal, data preparation in defence, modelling in midfield and delivery in attack." width="740"></p>
+<p align="center"><strong>Mourad Kraiem</strong> · Computer science at ENSI<br>I build computer vision and Arabic NLP tools, and design machine learning competitions.</p>
 
-<p align="center"><img src="project-sign.png" alt="Selected projects" width="385"></p>
+<p align="center"><a href="../../editions/solo-leveling/README.md">Solo Leveling</a> · <a href="../../editions/assassins-creed/README.md">Assassin’s Creed</a> · <a href="../../editions/one-piece/README.md">One Piece</a> · <a href="../../editions/gta/README.md">GTA</a> · <strong>Football</strong> · <a href="../../README.md">All worlds</a></p>
 
-<p align="center"><a href="https://github.com/Soni-KR/pcdent"><img src="item-0.webp" alt="PCDent — Dentist-reviewed detections on panoramic scans." width="365"></a> <img src="item-1.webp" alt="MG-Retriever — Graph retrieval for Arabic medical questions." width="365"></p>
+<p align="center"><img src="../../assets/collection/football/challenges.svg" width="100%" alt="Set pieces"></p>
 
-<p align="center"><a href="https://github.com/Soni-KR/AIGOAT1.0-Task2-Monocular-Depth-Estimation-from-Single-RGB-Images-solution"><img src="item-2.webp" alt="AI GOAT — A dense depth map from one RGB image." width="365"></a> <a href="https://github.com/Soni-KR/penalty-kick-ml-learning-path"><img src="item-3.webp" alt="Penalty Kick ML — Sixteen notebooks on predicting a penalty." width="365"></a></p>
+<p align="center"><a href="https://penaltykick-lab.vercel.app/"><img src="../../assets/collection/football/dataleaders.svg" width="49%" alt="DataLeaders 2.0 · Problem setter"></a> <a href="https://github.com/Soni-KR/Go-Data-Science-5.0-solution-proposal"><img src="../../assets/collection/football/gods.svg" width="49%" alt="Go Data Science 5.0 · Technical manager"></a></p>
 
-<p align="center"><strong>SYP 7.0</strong> · 1st &nbsp; / &nbsp; <strong>DataLeaders 1.0</strong> · 1st &nbsp; / &nbsp; <strong>AI GOAT 1.0</strong> · 2nd</p>
+<p align="center"><img src="../../assets/collection/football/projects.svg" width="100%" alt="Match programme"></p>
 
-<p align="center"><a href="https://mouradkraiem.vercel.app"><img src="nav-0.png" alt="Portfolio" width="115"></a> <a href="https://www.linkedin.com/in/mourad-kraiem-99a0952a1/"><img src="nav-1.png" alt="LinkedIn" width="115"></a> <a href="https://github.com/Soni-KR/Improving-News-Prediction-through-Multi-Agent-Systems"><img src="nav-2.png" alt="Research" width="115"></a> <a href="mailto:mourad.kraiem@ensi-uma.tn"><img src="nav-3.png" alt="Email" width="115"></a></p>
+<p align="center"><a href="https://github.com/Soni-KR/pcdent"><img src="../../assets/collection/football/pcdent.svg" width="49%" alt="PCDent · Dentist-reviewed X-ray findings"></a> <a href="https://github.com/Soni-KR/Explainable-G-RAG-Arabic-Medical-QA"><img src="../../assets/collection/football/retriever.svg" width="49%" alt="MG-Retriever · Evidence for Arabic medical Q&amp;A"></a></p>
 
-<p align="center"><a href="https://github.com/Soni-KR"><img src="https://komarev.com/ghpvc/?username=Soni-KR&amp;style=flat-square&amp;color=535353&amp;label=PROFILE+VIEWS" alt="Profile views"></a> &nbsp; <a href="https://github.com/Soni-KR?tab=followers"><img src="https://img.shields.io/github/followers/Soni-KR?style=flat-square&amp;label=FOLLOWERS&amp;color=535353&amp;labelColor=555555" alt="GitHub followers"></a></p>
+<p align="center"><a href="https://github.com/Soni-KR/AIGOAT1.0-Task2-Monocular-Depth-Estimation-from-Single-RGB-Images-solution"><img src="../../assets/collection/football/depth.svg" width="49%" alt="AI GOAT · Depth from one RGB image"></a> <a href="https://github.com/Soni-KR/penalty-kick-ml-learning-path"><img src="../../assets/collection/football/penalty-ml.svg" width="49%" alt="Penalty Kick ML · 16 hands-on ML notebooks"></a></p>
 
-<hr>
+<p align="center"><a href="https://github.com/Soni-KR/ARE-Chatbot"><img src="../../assets/collection/football/are.svg" width="49%" alt="ARE Chatbot · Robotics club Q&amp;A · Project of the Year"></a> <a href="https://www.sciencedirect.com/science/article/abs/pii/S0169023X26000832"><img src="../../assets/collection/football/news.svg" width="49%" alt="Arabic Health News · Published research · Disease prediction"></a></p>
 
-<p align="center"><a href="../solo-leveling/README.md">Solo Leveling</a> &nbsp;·&nbsp; <a href="../assassins-creed/README.md">Assassin’s Creed</a> &nbsp;·&nbsp; <a href="../one-piece/README.md">One Piece</a> &nbsp;·&nbsp; <a href="../gta/README.md">GTA</a> &nbsp;·&nbsp; <a href="../football/README.md">Football</a> &nbsp;·&nbsp; <a href="../../README.md">All worlds</a></p>
+<p align="center"><a href="https://penaltykick-lab.vercel.app/"><img src="../../assets/collection/football/penalty-lab.svg" width="49%" alt="PenaltyKick Lab · Take a shot and explore the odds"></a> <a href="https://github.com/Soni-KR/lora-dialogue-summarization"><img src="../../assets/collection/football/lora.svg" width="49%" alt="LoRA Summarization · ROUGE-L 20.42 → 36.71 · 500 dialogues"></a></p>
+
+<p align="center"><a href="https://mouradkraiem.vercel.app">Explore all 37 portfolio projects ↗</a></p>
+
+<p align="center"><img src="../../assets/collection/football/honors.svg" width="100%" alt="Trophy cabinet"></p>
+
+<p align="center"><img src="../../assets/collection/football/orbyx.svg" width="32%" alt="ORBYX ML · 1ST PLACE · Kepler exoplanets"> <img src="../../assets/collection/football/dataleaders-award.svg" width="32%" alt="DataLeaders 1.0 · 1ST PLACE · Voting prediction"> <img src="../../assets/collection/football/syp.svg" width="32%" alt="SYP 7.0 · 1ST PLACE · stART · AI + VR"></p>
+
+<p align="center"><a href="https://github.com/Soni-KR/AIGOAT1.0-Task2-Monocular-Depth-Estimation-from-Single-RGB-Images-solution"><img src="../../assets/collection/football/ai-goat.svg" width="32%" alt="AI GOAT 1.0 · 2ND PLACE · Imaging + depth"></a> <a href="https://codeforces.com/profile/Soni-KR"><img src="../../assets/collection/football/codeforces.svg" width="32%" alt="Codeforces · SPECIALIST · Soni-KR"></a> <a href="https://github.com/Soni-KR/ARE-Chatbot"><img src="../../assets/collection/football/project-of-year.svg" width="32%" alt="ARE Chatbot · PROJECT OF THE YEAR · ENSI Robotics"></a></p>
+
+<p align="center"><a href="https://mouradkraiem.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/mourad-kraiem-99a0952a1/">LinkedIn</a> · <a href="https://github.com/Soni-KR/Improving-News-Prediction-through-Multi-Agent-Systems">Research</a> · <a href="mailto:mourad.kraiem@ensi-uma.tn">Email</a></p>
+
+<p align="center"><a href="https://github.com/Soni-KR"><img src="https://komarev.com/ghpvc/?username=Soni-KR&amp;style=for-the-badge&amp;color=ffde82&amp;label=PROFILE+VIEWS" alt="Profile views"></a> &nbsp; <a href="https://github.com/Soni-KR?tab=followers"><img src="https://img.shields.io/github/followers/Soni-KR?style=for-the-badge&amp;logo=github&amp;logoColor=82efbd&amp;label=FOLLOWERS&amp;color=82efbd&amp;labelColor=0b2c26" alt="GitHub followers"></a></p>
